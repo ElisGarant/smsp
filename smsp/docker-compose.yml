@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  parser:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./config.toml:/app/config.toml   # конфиг монтируется как файл
+      - ./data.json:/app/data.json        # данные (чаты, ключевые слова)
+      - ./sessions:/app                   # сессии Telethon
+    working_dir: /app

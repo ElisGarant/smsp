@@ -1,0 +1,22 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           Конфигурация Telegram Parser                       ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+[telegram]
+# Получить на https://my.telegram.org/apps
+api_id   = 27169670
+api_hash = "bb4f24e643872c7fa3cb626127126143"
+
+# Токен бота — получить у @BotFather
+bot_token = "8586985228:AAFkKi-gw5X0FkakFMgJKJbZ1wSs9YJJ9vc"
+
+# Ваш числовой Telegram ID — узнать у @userinfobot
+owner_id = 5949150362
+
+# Имя файла сессии юзербота (без расширения .session)
+session_name = "userbot"
+
+
+[storage]
+# Файл с данными: чаты, ключевые слова, флаг активности
+data_file = "data.json"
